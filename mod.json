@@ -1,0 +1,58 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "waffwaffles.fixed-menu-physics",
+	"name": "Fixed Menu Physics",
+	"version": "v1.0.0",
+	"developer": "WaffWaffles",
+	"description": "Fixes icons orienting incorrectly on the main menu at high FPS, and lets you filter which icons appear.",
+	"dependencies": {
+		"hiimjustin000.more_icons": {
+			"version": ">=v3.0.2",
+			"required": false
+		}
+	},
+	"tags": ["bugfix", "customization", "offline"],
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enable Mod",
+			"default": true
+		},
+		"fix-physics": {
+			"type": "bool",
+			"name": "Fixed Menu Physics",
+			"default": true
+		},
+		"menu-icon-filter": {
+			"type": "title",
+			"name": "Menu Icon Filter"
+		},
+		"unlock-status": {
+			"type": "string",
+			"name": "Unlock Status",
+			"default": "Any",
+			"one-of": ["Any", "Unlocked", "Locked"]
+		},
+		"obtainable-only": {
+			"type": "bool",
+			"name": "Obtainable Only",
+			"default": false
+		},
+		"equipped-only": {
+			"type": "bool",
+			"name": "Equipped Only",
+			"default": false
+		},
+		"disable": {
+			"type": "bool",
+			"name": "Disable",
+			"default": false
+		}
+	}
+}
